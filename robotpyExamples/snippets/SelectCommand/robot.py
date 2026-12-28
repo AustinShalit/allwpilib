@@ -32,8 +32,8 @@ class MyRobot(commands2.TimedCommandRobot):
         """
 
         super().__init__()
-        # An example selectcommand. Will select from the three commands based on the value returned
-        # by the selector method at runtime. Note that selectcommand takes a generic type, so the
+        # An example SelectCommand. Will select from the three commands based on the value returned
+        # by the selector method at runtime. Note that SelectCommand takes a generic type, so the
         # selector does not have to be an enum; it could be any desired type (string, integer,
         # boolean, double...)
         self.autonomous_command = commands2.SelectCommand(
@@ -62,7 +62,7 @@ class MyRobot(commands2.TimedCommandRobot):
         {org.wpilib.command2.button.JoystickButton}.
         """
 
-    # An example selector method for the selectcommand.
+    # An example selector method for the SelectCommand.
     def select(self) -> CommandSelector:
         """Returns the selector that will select which command to run.
         Can base this choice on logical conditions evaluated at runtime.

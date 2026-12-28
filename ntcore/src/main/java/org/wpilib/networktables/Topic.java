@@ -66,7 +66,7 @@ public class Topic {
    * Gets the type string of the topic. This may have more information than the numeric type
    * (especially for raw values).
    *
-   * @return the topic's type
+   * @return the topic's type string
    */
   public String getTypeString() {
     return NetworkTablesJNI.getTopicTypeString(m_handle);

@@ -146,8 +146,8 @@ public final class Units {
   public static final LinearVelocityUnit MetersPerSecond = Meters.per(Second);
 
   /**
-   * A unit of linear velocity equivalent to travelling at a rate one {@link #Feet Foot} per {@link
-   * #Second}.
+   * A unit of linear velocity equivalent to travelling at a rate of one {@link #Feet Foot} per
+   * {@link #Second}.
    */
   public static final LinearVelocityUnit FeetPerSecond = Feet.per(Second);
 

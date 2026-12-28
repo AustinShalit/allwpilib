@@ -33,8 +33,8 @@ class RomiGyro : public wpi::telemetry::TelemetryLoggable {
    *
    * The angle is based on integration of the returned rate form the gyro.
    * The angle is continuous, that is, it will continue from 2π->3π radians.
-   * This allows algorithms that wouldn't want to see a discontinuity in the
-   * gyro output as it sweeps from 2π to 0 on the second time around.
+   * This allows algorithms to avoid seeing a discontinuity in the gyro output
+   * as it sweeps from 2π to 0 on the second time around.
    *
    * @return The current heading of the robot.
    */

@@ -10,7 +10,7 @@
 #include "wpi/hardware/discrete/DigitalOutput.hpp"
 
 /**
- * This is a sample program demonstrating how to communicate to a light
+ * This is a sample program demonstrating how to communicate with a light
  * controller from the robot code using the Systemcore's Smart I/O ports with
  * Digital Output.
  */

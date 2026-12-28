@@ -12,7 +12,7 @@ import wpilib
 
 class MyRobot(wpilib.TimedRobot):
     """
-    This is a sample program demonstrating how to communicate to a light controller from the robot
+    This is a sample program demonstrating how to communicate with a light controller from the robot
     code using the Systemcore's I2C port.
     """
 

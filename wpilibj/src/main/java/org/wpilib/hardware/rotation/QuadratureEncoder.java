@@ -108,7 +108,7 @@ public class QuadratureEncoder implements CounterBase, TelemetryLoggable, AutoCl
   }
 
   /**
-   * Used to divide raw encoder counts down to the values returned by get().
+   * Used to divide raw encoder counts down to the values returned by {@link #get()}.
    *
    * @return the scale factor used to convert raw encoder counts to scaled count values
    */
@@ -196,7 +196,7 @@ public class QuadratureEncoder implements CounterBase, TelemetryLoggable, AutoCl
 
   /**
    * Get the current rate of the encoder. Units are distance per second as scaled by the value from
-   * setDistancePerPulse().
+   * {@link #setDistancePerPulse(double)}.
    *
    * @return The current rate of the encoder.
    */

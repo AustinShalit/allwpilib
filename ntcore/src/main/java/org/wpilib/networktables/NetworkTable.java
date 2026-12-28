@@ -313,7 +313,7 @@ public final class NetworkTable {
 
   /**
    * Returns the table at the specified key. If there is no table at the specified key, it will
-   * create a new table
+   * create a new table.
    *
    * @param key the name of the table relative to this one
    * @return a sub table relative to this one

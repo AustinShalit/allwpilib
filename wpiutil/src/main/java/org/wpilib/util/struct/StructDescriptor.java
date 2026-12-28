@@ -12,7 +12,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.Stack;
 
-/** Raw struct dynamic struct descriptor. */
+/** Dynamic raw struct descriptor. */
 public class StructDescriptor {
   StructDescriptor(String name) {
     m_name = name;

@@ -10,7 +10,7 @@ import org.wpilib.hardware.imu.OnboardIMU.MountOrientation;
 import org.wpilib.telemetry.Telemetry;
 
 /**
- * on board IMU snippets for wpilib-docs.
+ * Onboard IMU snippets for wpilib-docs.
  * https://docs.wpilib.org/en/stable/docs/software/hardware-apis/sensors/accelerometers-software.html
  */
 public class Robot extends TimedRobot {

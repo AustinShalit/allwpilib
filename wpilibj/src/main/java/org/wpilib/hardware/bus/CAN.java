@@ -110,7 +110,7 @@ public class CAN implements Closeable {
    * @param data The data to write
    * @param dataLength The data length
    * @param flags The flags
-   * @return TODO
+   * @return HAL status code (0 on success)
    */
   public int writePacketNoThrow(int apiId, byte[] data, int dataLength, int flags) {
     return CANAPIJNI.writeCANPacketNoThrow(m_handle, apiId, data, dataLength, flags);
@@ -125,7 +125,7 @@ public class CAN implements Closeable {
    * @param dataLength The data length
    * @param flags The flags
    * @param repeatMs The period to repeat the packet at.
-   * @return TODO
+   * @return HAL status code (0 on success)
    */
   public int writePacketRepeatingNoThrow(
       int apiId, byte[] data, int dataLength, int flags, int repeatMs) {
@@ -141,7 +141,7 @@ public class CAN implements Closeable {
    * @param data The data to write
    * @param dataLength The data length
    * @param flags The flags
-   * @return TODO
+   * @return HAL status code (0 on success)
    */
   public int writeRTRFrameNoThrow(int apiId, byte[] data, int dataLength, int flags) {
     return CANAPIJNI.writeCANRTRFrameNoThrow(m_handle, apiId, data, dataLength, flags);

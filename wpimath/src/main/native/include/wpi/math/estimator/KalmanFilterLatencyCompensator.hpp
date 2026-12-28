@@ -81,7 +81,7 @@ class KalmanFilterLatencyCompensator {
    *                                 measurement.
    * @param nominalDt                The nominal timestep.
    * @param y                        The measurement.
-   * @param globalMeasurementCorrect The function take calls correct() on the
+   * @param globalMeasurementCorrect The function that calls correct() on the
    *                                 observer.
    * @param timestamp                The timestamp of the measurement.
    */

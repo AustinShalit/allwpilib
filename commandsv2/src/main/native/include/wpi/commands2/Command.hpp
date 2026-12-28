@@ -397,9 +397,7 @@ class Command : public wpi::telemetry::TelemetryLoggable,
   bool IsScheduled() const;
 
   /**
-   * Whether the command requires a given subsystem.  Named "HasRequirement"
-   * rather than "requires" to avoid confusion with Command::Requires(Subsystem)
-   * -- this may be able to be changed in a few years.
+   * Whether the command requires a given subsystem.
    *
    * @param requirement the subsystem to inquire about
    * @return whether the subsystem is required

@@ -222,10 +222,10 @@ public interface Command extends ComplexTunable {
   /**
    * Creates a new command that runs this one for a maximum duration, after which it is forcibly
    * canceled. This is particularly useful for autonomous routines where you want to prevent your
-   * entire autonomous period spent stuck on a single action because a mechanism doesn't quite reach
-   * its setpoint (for example, spinning up a flywheel or driving to a particular location on the
-   * field). The resulting command will have the same name as this one, with the timeout period
-   * appended.
+   * entire autonomous period from being spent stuck on a single action because a mechanism doesn't
+   * quite reach its setpoint (for example, spinning up a flywheel or driving to a particular
+   * location on the field). The resulting command will have the same name as this one, with the
+   * timeout period appended.
    *
    * @param timeout the maximum duration that the command is permitted to run. Negative or zero
    *     values will result in the command running only once before being canceled.

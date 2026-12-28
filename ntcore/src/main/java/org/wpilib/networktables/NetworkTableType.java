@@ -60,8 +60,8 @@ public enum NetworkTableType {
   /**
    * Convert from the numerical representation of type to an enum type.
    *
-   * @param value The numerical representation of kind
-   * @return The kind
+   * @param value The numerical representation of the type
+   * @return The type
    */
   public static NetworkTableType getFromInt(int value) {
     return switch (value) {
@@ -84,7 +84,7 @@ public enum NetworkTableType {
    * Convert from a type string to an enum type.
    *
    * @param typeString type string
-   * @return The kind
+   * @return The type
    */
   public static NetworkTableType getFromString(String typeString) {
     return switch (typeString) {

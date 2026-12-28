@@ -80,7 +80,7 @@ enum OpenFlags : unsigned {
   /// child process.
   OF_ChildInherit = 8,
 
-  /// Force files Atime to be updated on access. Only makes a difference on
+  /// Force the file's atime to be updated on access. Only makes a difference on
   /// windows.
   OF_UpdateAtime = 16,
 };

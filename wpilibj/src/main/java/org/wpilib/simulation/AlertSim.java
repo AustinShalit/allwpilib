@@ -55,7 +55,7 @@ public final class AlertSim {
 
   /**
    * Gets the number of alerts. Note: this is not guaranteed to be consistent with the number of
-   * alerts returned by GetAll.
+   * alerts returned by {@link #getAll()}.
    *
    * @return the number of alerts, or zero while alert data is unavailable
    */

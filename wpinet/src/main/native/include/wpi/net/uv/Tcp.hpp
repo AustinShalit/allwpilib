@@ -179,11 +179,9 @@ class Tcp final : public NetworkStreamImpl<Tcp, uv_tcp_t> {
    * An error signal can be emitted because of either this function or the
    * ones mentioned above.
    *
-   * Available flags are:
-   *
    * @param ip The address to which to bind.
    * @param port The port to which to bind.
-   * @param flags Optional additional flags.
+   * @param flags Optional additional flags (e.g. UV_TCP_IPV6ONLY).
    */
   void Bind(std::string_view ip, unsigned int port, unsigned int flags = 0);
 
@@ -195,11 +193,9 @@ class Tcp final : public NetworkStreamImpl<Tcp, uv_tcp_t> {
    * An error signal can be emitted because of either this function or the
    * ones mentioned above.
    *
-   * Available flags are:
-   *
    * @param ip The address to which to bind.
    * @param port The port to which to bind.
-   * @param flags Optional additional flags.
+   * @param flags Optional additional flags (e.g. UV_TCP_IPV6ONLY).
    */
   void Bind6(std::string_view ip, unsigned int port, unsigned int flags = 0);
 

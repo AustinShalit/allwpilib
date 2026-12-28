@@ -60,7 +60,7 @@ public class KalmanFilterLatencyCompensator<S extends Num, I extends Num, O exte
    * @param observer The observer to apply the past global measurement.
    * @param nominalDt The nominal timestep in seconds.
    * @param y The measurement.
-   * @param globalMeasurementCorrect The function take calls correct() on the observer.
+   * @param globalMeasurementCorrect The function that calls correct() on the observer.
    * @param timestamp The timestamp of the measurement in seconds.
    */
   public <R extends Num> void applyPastGlobalMeasurement(

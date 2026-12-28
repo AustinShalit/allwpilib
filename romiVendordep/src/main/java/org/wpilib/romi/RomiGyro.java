@@ -144,9 +144,8 @@ public class RomiGyro implements TelemetryLoggable {
    * Return the actual angle in degrees that the robot is currently facing.
    *
    * <p>The angle is based on integration of the returned rate form the gyro. The angle is
-   * continuous, that is, it will continue from 360->361 degrees. This allows algorithms that
-   * wouldn't want to see a discontinuity in the gyro output as it sweeps from 360 to 0 on the
-   * second time around.
+   * continuous, that is, it will continue from 360->361 degrees. This allows algorithms to avoid
+   * seeing a discontinuity in the gyro output as it sweeps from 360 to 0 on the second time around.
    *
    * @return the current heading of the robot in degrees.
    */
