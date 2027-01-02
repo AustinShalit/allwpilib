@@ -45,8 +45,7 @@ public class Timer {
    * <p>This number only changes in full integer increments and always counts down, both when
    * connected to the real field and when the DS is in match mode.
    *
-   * <p>When the DS is not running a match (for example, practice mode without an FMS), this number
-   * returns -1.0.
+   * <p>When the DS is not running a match, this number returns -1.0.
    *
    * <p>Simulation matches DS behavior without an FMS connected.
    *
