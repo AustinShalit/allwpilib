@@ -574,32 +574,32 @@ class Gamepad : public HIDDevice, public wpi::telemetry::TelemetryLoggable {
   BooleanEvent RightStick(EventLoop* loop) const;
 
   /**
-   * Read the value of the right bumper button on the controller.
+   * Read the value of the left bumper button on the controller.
    *
    * @return The state of the button.
    */
   bool GetLeftBumperButton() const;
 
   /**
-   * Whether the right bumper button was pressed since the last check.
+   * Whether the left bumper button was pressed since the last check.
    *
    * @return Whether the button was pressed since the last check.
    */
   bool GetLeftBumperButtonPressed();
 
   /**
-   * Whether the right bumper button was released since the last check.
+   * Whether the left bumper button was released since the last check.
    *
    * @return Whether the button was released since the last check.
    */
   bool GetLeftBumperButtonReleased();
 
   /**
-   * Constructs an event instance around the right bumper button's
+   * Constructs an event instance around the left bumper button's
    * digital signal.
    *
    * @param loop the event loop instance to attach the event to.
-   * @return an event instance representing the right bumper button's
+   * @return an event instance representing the left bumper button's
    * digital signal attached to the given loop.
    */
   BooleanEvent LeftBumper(EventLoop* loop) const;

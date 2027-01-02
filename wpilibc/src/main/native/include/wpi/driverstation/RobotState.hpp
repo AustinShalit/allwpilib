@@ -212,7 +212,7 @@ class RobotState final {
    * robot framework classes will call it automatically after the main robot
    * class is instantiated.
    *
-   * This is what changes the DS to showing robot code ready.
+   * This is what changes the DS to show robot code ready.
    */
   static void ObserveUserProgramStarting();
 

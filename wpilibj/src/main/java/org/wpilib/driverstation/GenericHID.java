@@ -411,9 +411,9 @@ public final class GenericHID implements HIDDevice {
   }
 
   /**
-   * Get the number of axes for the HID.
+   * Get the bitmask of available axes for the HID.
    *
-   * @return the number of axis for the current HID
+   * @return the bitmask of available axes for the current HID
    */
   public int getAxesAvailable() {
     return DriverStationBackend.getStickAxesAvailable(m_port);
@@ -429,9 +429,9 @@ public final class GenericHID implements HIDDevice {
   }
 
   /**
-   * For the current HID, return the number of POVs.
+   * For the current HID, return the bitmask of available POVs.
    *
-   * @return the number of POVs for the current HID
+   * @return the bitmask of available POVs for the current HID
    */
   public int getPOVsAvailable() {
     return DriverStationBackend.getStickPOVsAvailable(m_port);
@@ -447,9 +447,9 @@ public final class GenericHID implements HIDDevice {
   }
 
   /**
-   * For the current HID, return the number of buttons.
+   * For the current HID, return the bitmask of available buttons.
    *
-   * @return the number of buttons for the current HID
+   * @return the bitmask of available buttons for the current HID
    */
   public long getButtonsAvailable() {
     return DriverStationBackend.getStickButtonsAvailable(m_port);

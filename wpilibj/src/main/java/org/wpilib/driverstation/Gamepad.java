@@ -105,7 +105,7 @@ public class Gamepad implements HIDDevice, TelemetryLoggable {
     }
   }
 
-  /** Represents an axis on an Gamepad. */
+  /** Represents an axis on a Gamepad. */
   public enum Axis {
     /** Left X axis. */
     LEFT_X(0, "LeftX"),
@@ -1454,7 +1454,7 @@ public class Gamepad implements HIDDevice, TelemetryLoggable {
   /**
    * Get the bitmask of axes for the gamepad.
    *
-   * @return the number of axis for the current gamepad
+   * @return the bitmask of available axes for the current gamepad
    */
   public int getAxesAvailable() {
     return m_hid.getAxesAvailable();

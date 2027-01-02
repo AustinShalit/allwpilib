@@ -150,7 +150,7 @@ public final class RobotState {
 
   /**
    * Gets a value indicating whether the Driver Station requires the robot to be running in
-   * operator-controller mode and enabled.
+   * operator-controlled mode and enabled.
    *
    * <p>This method always returns {@code false} while the main robot class is being constructed and
    * initialized (more specifically, it returns {@code false} until {@link
@@ -406,7 +406,7 @@ public final class RobotState {
    * setup performed in the main robot class may be incorrectly bound to the opmode selected in the
    * DS if it's connected by the time the robot program boots up.
    *
-   * <p>This is what changes the DS to showing robot code ready.
+   * <p>This is what changes the DS to show robot code ready.
    *
    * @see #getOpMode()
    * @see #getOpModeId()
